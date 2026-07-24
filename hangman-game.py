@@ -1,7 +1,7 @@
 import random
 
-# We store the graphics in a list.
-# Index 0 is the "Game Over" state. Index 6 is the starting empty scaffold.
+# stored the ASCII art for the hangman graphics in a list, where each index corresponds to the number of attempts left. The first index (0) represents the final state of the hangman when the player has lost, and the last index (6) represents the initial state with no parts of the hangman drawn yet.
+
 HANGMAN_PICS = [
     """
   +---+
@@ -109,14 +109,14 @@ def play_hangman():
 
         guessed_letters.add(guess)
         if guess in secret_word:
-            print("\n✅ Good guess!")
+            print("\nGood guess!")
         else:
-            print("\n❌ Oops! That letter is not in the word.")
+            print("\nOops! That letter is not in the word.")
             attempts_left -= 1
 
     # Print the final doomed graphic (index 0)
     print(HANGMAN_PICS[0])
-    print(f"\n💀 Game Over! The word was: {secret_word}")
+    print(f"\nGame Over! The word was: {secret_word}")
 
 
 if __name__ == "__main__":
