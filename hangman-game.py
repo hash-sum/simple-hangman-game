@@ -101,10 +101,10 @@ def play_hangman():
         guess = input("\nGuess a letter: ").lower()
 
         if len(guess) != 1 or not guess.isalpha():
-            print("\n⚠️ Please enter a single valid letter.")
+            print("\n Please enter a single valid letter.")
             continue
         if guess in guessed_letters:
-            print("\n⚠️ You already guessed that letter!")
+            print("\n You already guessed that letter!")
             continue
 
         guessed_letters.add(guess)
